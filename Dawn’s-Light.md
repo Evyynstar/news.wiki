@@ -1,0 +1,1 @@
+Welcome to Dawn’s Light! This is a casual guild for those that play ESO in the mornings or daytime. This guild was created for those that are looking for trials, dungeons, and daily pledge groups that are available during the workday.
